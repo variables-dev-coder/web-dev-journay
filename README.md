@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Day 1 HTML & CSS Project
 
 ## Today's Learning Objectives
@@ -34,3 +35,7 @@
 - [MDN Web Docs - CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [W3Schools HTML Tutorial](https://www.w3schools.com/html/)
 - [W3Schools CSS Tutorial](https://www.w3schools.com/css/)
+=======
+# web-dev-journay
+My web development learning journey with daily projects
+>>>>>>> f823954cf630b9005e668bf49dab2d836e6bbab2
