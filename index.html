@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Day 1 HTML/CSS Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-code"></i> Welcome to Day 1 of HTML & CSS</h1>
+            <p class="subtitle">My journey to becoming a web developer starts here!</p>
+        </header>
+        
+        <main>
+            <div class="content-grid">
+                <section class="card">
+                    <h2><i class="fas fa-html5"></i> HTML Basics</h2>
+                    <p>HTML (HyperText Markup Language) is the structure of web pages.</p>
+                    <ul>
+                        <li>Elements & Tags</li>
+                        <li>Attributes</li>
+                        <li>Semantic Structure</li>
+                    </ul>
+                </section>
+                
+                <section class="card">
+                    <h2><i class="fas fa-css3-alt"></i> CSS Basics</h2>
+                    <p>CSS (Cascading Style Sheets) this web pages look beautiful.</p>
+                    <ul>
+                        <li>Selectors</li>
+                        <li>Properties & Values</li>
+                        <li>Box Model</li>
+                    </ul>
+                </section>
+                
+                <section class="card">
+                    <h2><i class="fas fa-check-circle"></i> Today's Goals</h2>
+                    <p>By the end of Day 1, I am be able to:</p>
+                    <ol>
+                        <li>Create a basic HTML structure</li>
+                        <li>Style elements with CSS</li>
+                        <li>Link CSS to HTML</li>
+                        <li>Build a simple webpage</li>
+                    </ol>
+                </section>
+            </div>
+            
+            <div class="practice-area">
+                <h2><i class="fas fa-laptop-code"></i> Practice Area</h2>
+                <div class="code-example">
+                    <h3>Try modifying this HTML:</h3>
+                    <div class="html-example">
+                        <p id="changeable-text">Change this text using the button below!</p>
+                        <button id="change-text-btn">Change Text</button>
+                    </div>
+                    
+                    <h3>Try modifying this CSS:</h3>
+                    <div class="css-example">
+                        <div class="color-box" id="color-box">Click to change my color!</div>
+                        <button id="change-color-btn">Change Color</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="next-steps">
+                <h2><i class="fas fa-road"></i> Next Steps</h2>
+                <div class="steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <p>Learn HTML tags (div, p, h1-h6, a, img)</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <p>Learn CSS basics (colors, fonts, margins, padding)</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <p>Build a simple personal webpage</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Created with <i class="fas fa-heart"></i> on your first day of web development</p>
+            <p class="footer-links">
+                <a href="#"><i class="fab fa-html5"></i> HTML Reference</a> | 
+                <a href="#"><i class="fab fa-css3-alt"></i> CSS Reference</a> | 
+                <a href="#"><i class="fas fa-question-circle"></i> Help</a>
+            </p>
+        </footer>
+    </div>
+    
+    <script>
+        // Simple JavaScript for interactive elements
+        document.getElementById('change-text-btn').addEventListener('click', function() {
+            document.getElementById('changeable-text').textContent = "Great job! You just changed HTML content!";
+            this.textContent = "Text Changed!";
+        });
+        
+        document.getElementById('change-color-btn').addEventListener('click', function() {
+            const colors = ['#4CAF50', '#2196F3', '#FF9800', '#9C27B0', '#F44336'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.getElementById('color-box').style.backgroundColor = randomColor;
+            this.textContent = "Color Changed!";
+        });
+        
+        document.getElementById('color-box').addEventListener('click', function() {
+            const colors = ['#4CAF50', '#2196F3', '#FF9800', '#9C27B0', '#F44336'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            this.style.backgroundColor = randomColor;
+        });
+    </script>
+</body>
+</html>
